@@ -85,7 +85,7 @@ LFU에서 사용 횟수가 같으면 가장 오래전에 사용한 block을 교�
 
 ## 결과 분석
 
-메모리 접근 733,288회가 담긴 trace를 cache size 16 KB, block size 32 bytes 조건에서 비교했습니다. 이 trace 파일은 저장소에 없습니다.
+메모리 접근 733,288회가 담긴 trace를 cache size 16 KB, block size 32 bytes 조건에서 비교했습니다.
 
 **D-cache miss rate**
 
