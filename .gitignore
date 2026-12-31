@@ -1,0 +1,7 @@
+# build output
+*.o
+*.dSYM/
+mips-assembler/runfile
+
+# macOS
+.DS_Store
