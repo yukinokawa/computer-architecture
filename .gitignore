@@ -2,6 +2,7 @@
 *.o
 *.dSYM/
 mips-assembler/runfile
+cache-simulator/cacheSim.out
 
 # macOS
 .DS_Store
