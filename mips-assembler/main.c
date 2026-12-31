@@ -665,7 +665,7 @@ static void encode_instruction(char *opcode, char *rest, uint32_t pc)
 		return;
 	}
 
-	// jump: target address의 상위 26비트를 사용
+	// jump: target address를 2-bit 오른쪽으로 민 값의 하위 26비트를 사용
 	if (strcmp(opcode, "j") == 0 || strcmp(opcode, "jal") == 0) {
 		Symbol *target;
 		uint32_t op = (strcmp(opcode, "j") == 0) ? 0x02u : 0x03u;
