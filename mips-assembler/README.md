@@ -1,6 +1,6 @@
 # MIPS Assembler
 
-MIPS assembly 파일(`.s`)을 읽어 machine code를 나타내는 이진 문자열 파일(`.o`)로 바꾸는 2-pass assembler입니다. 과제에서 제공한 skeleton code를 바탕으로 C99와 표준 라이브러리만 사용해 구현했습니다.
+MIPS assembly 파일(`.s`)을 읽어 machine code를 나타내는 이진 문자열 파일(`.o`)로 바꾸는 2-pass assembler입니다. 과제에서 제공한 skeleton code를 바탕으로 직접 구현했으며, C99와 표준 라이브러리만 사용했습니다.
 
 ## 실행 방법
 
