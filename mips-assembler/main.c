@@ -832,7 +832,7 @@ int main(int argc, char *argv[])
 
 	if (argc != 2) {
 		printf("Usage: ./runfile <assembly file>\n");
-		printf("Example) ./runfile ./sample_input/example1.s\n");
+		printf("Example) ./runfile ./tests/la_expansion.s\n");
 		return 0;
 	}
 
