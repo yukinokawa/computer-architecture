@@ -1,6 +1,6 @@
 # Computer Architecture
 
-컴퓨터아키텍처의 명령어 encoding과 cache 동작을 C로 구현한 프로젝트 모음입니다.
+명령어 encoding과 cache 동작을 C로 구현한 컴퓨터아키텍처 프로젝트입니다.
 
 | 프로젝트 | 내용 | 언어 |
 |:---|:---|:---|
