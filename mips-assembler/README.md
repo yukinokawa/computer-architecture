@@ -134,7 +134,7 @@ opcode rs    rt    rd    shamt funct
 | `control_flow.s` | 앞뒤 방향의 branch와 jump |
 | `la_expansion.s` | `la` 확장에 따른 label 주소 변화 |
 
-위 테스트 4개를 모두 통과합니다. 저장소에 포함하지 않은 별도의 샘플 5개도 모두 통과했습니다.
+위 테스트 4개를 모두 통과합니다. 별도의 샘플 5개도 모두 통과했습니다.
 
 ## 제한 사항
 
